@@ -1,16 +1,4 @@
 # 🔎 UAT Plan and Test Scenarios
-## Harvest-to-Delivery Monitoring System
-
-| Document Information | Details |
-|---|---|
-| Project | AgriTrack |
-| Document Type | UAT Plan and Test Scenarios |
-| Version | 1.0 |
-| Date | 13 December 2026 |
-| Status | Draft - Portfolio Simulation |
-
-> **Note:** AgriTrack is a simulated company. The project scenario, process assumptions, and dataset are created for portfolio purposes and do not represent real stakeholder interviews or company operations. All figures are based on the simulated dataset.
-
 ## 1. Purpose and Scope
 
 This document describes the User Acceptance Testing (UAT) approach for the Harvest-to-Delivery Monitoring System. It defines the test scenarios used to review whether the proposed system design meets the business requirements, user stories, use cases, and business rules.
