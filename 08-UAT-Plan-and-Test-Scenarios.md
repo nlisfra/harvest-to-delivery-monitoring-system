@@ -1,11 +1,13 @@
 # 🔎 UAT Plan and Test Scenarios
 ## 1. Purpose and Scope
 
-This document describes the User Acceptance Testing (UAT) approach for the Harvest-to-Delivery Monitoring System. It defines the test scenarios used to review whether the proposed system design meets the business requirements, user stories, use cases, and business rules.
+<p align="justify">
+This document outlines the UAT approach and test scenarios for the Harvest-to-Delivery Monitoring System to assess whether the proposed system meets the defined business requirements, user stories, use cases, and business rules. </p>
 
-The UAT scope covers the Figma prototype, Excel dashboard, and simulated dataset. Since no working application has been developed, testing is conducted as a structured walkthrough and data validation exercise. The author performs the walkthrough by acting as each user role. Therefore, the results represent a portfolio simulation, not formal acceptance by actual business users.
+<p align="justify">
+The UAT covers the Figma prototype, Excel dashboard, and simulated dataset. Since no working application has been developed, testing is conducted through walkthroughs and data validation, with the author acting as each user role. Therefore, the results are for portfolio purposes and do not represent formal user acceptance.</p>
 
-All scenarios are currently marked **Not Run** until the walkthrough is performed and the results are documented.
+All scenarios are currently marked Not Run until the walkthrough and documentation are completed.
 
 ## 2. UAT Approach
 
